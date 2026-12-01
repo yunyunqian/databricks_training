@@ -1,4 +1,4 @@
-# DRDC Databricks Training
+# Databricks Training
 
 Hands-on Databricks workshop guides covering Unity Catalog, Delta tables, exploratory data analysis, AI Functions, and Spark-native MLflow.
 
